@@ -13,7 +13,4 @@ Visualization: Matplotlib, Seaborn
 
 Accuracy: 94.64%
 Validated on preprocessed EEG data samples
-Published/presented at IEEE 2025 2nd Global AI Summit, Bhopal
 
-👥 Team
-Developed in collaboration with a 5-member research team under the guidance of the Department Head, VIT Bhopal University.
